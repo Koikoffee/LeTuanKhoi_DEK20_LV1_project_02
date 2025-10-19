@@ -1,0 +1,87 @@
+[RESUME] skipped 0 IDs already present in data/out; remaining 199999
+[RESUME] skipped 46000 IDs already present in data/out; remaining 153999
+[RESUME] skipped 0 IDs already present in data/out; remaining 199999
+[DURATION] 01:05:36 (3936s)
+[SUMMARY] {'input_ids': 199999, 'success': 198941, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 199, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T13:19:00.882258+00:00', 'finished_at': '2025-10-19T14:24:37.835884+00:00', 'duration_seconds': 3936, 'duration_hms': '01:05:36'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:32 (32s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:24:39.078020+00:00', 'finished_at': '2025-10-19T14:25:11.748940+00:00', 'duration_seconds': 32, 'duration_hms': '00:00:32'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:41 (41s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:25:12.974245+00:00', 'finished_at': '2025-10-19T14:25:54.593549+00:00', 'duration_seconds': 41, 'duration_hms': '00:00:41'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:25:55.820088+00:00', 'finished_at': '2025-10-19T14:26:33.802820+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:26:35.053073+00:00', 'finished_at': '2025-10-19T14:27:12.976418+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:42 (42s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:27:14.188403+00:00', 'finished_at': '2025-10-19T14:27:57.109531+00:00', 'duration_seconds': 42, 'duration_hms': '00:00:42'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:27:58.359981+00:00', 'finished_at': '2025-10-19T14:28:35.558647+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:28:36.800339+00:00', 'finished_at': '2025-10-19T14:29:14.147075+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:45 (45s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:29:15.379067+00:00', 'finished_at': '2025-10-19T14:30:00.691397+00:00', 'duration_seconds': 45, 'duration_hms': '00:00:45'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:30:01.924653+00:00', 'finished_at': '2025-10-19T14:30:39.787729+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:38 (38s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:30:41.029664+00:00', 'finished_at': '2025-10-19T14:31:19.709917+00:00', 'duration_seconds': 38, 'duration_hms': '00:00:38'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:41 (41s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:31:20.961157+00:00', 'finished_at': '2025-10-19T14:32:02.793670+00:00', 'duration_seconds': 41, 'duration_hms': '00:00:41'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:32:04.023299+00:00', 'finished_at': '2025-10-19T14:32:41.723781+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:32:42.966891+00:00', 'finished_at': '2025-10-19T14:33:20.772536+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:44 (44s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:33:22.016902+00:00', 'finished_at': '2025-10-19T14:34:06.201119+00:00', 'duration_seconds': 44, 'duration_hms': '00:00:44'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:38 (38s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:34:07.440818+00:00', 'finished_at': '2025-10-19T14:34:46.252463+00:00', 'duration_seconds': 38, 'duration_hms': '00:00:38'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:36 (36s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:34:47.498079+00:00', 'finished_at': '2025-10-19T14:35:24.178816+00:00', 'duration_seconds': 36, 'duration_hms': '00:00:36'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:42 (42s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:35:25.408973+00:00', 'finished_at': '2025-10-19T14:36:07.790533+00:00', 'duration_seconds': 42, 'duration_hms': '00:00:42'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:37 (37s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:36:09.008088+00:00', 'finished_at': '2025-10-19T14:36:46.767429+00:00', 'duration_seconds': 37, 'duration_hms': '00:00:37'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:00:35 (35s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:36:48.006094+00:00', 'finished_at': '2025-10-19T14:37:23.697032+00:00', 'duration_seconds': 35, 'duration_hms': '00:00:35'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
+[DURATION] 00:19:31 (1171s)
+[SUMMARY] {'input_ids': 1058, 'success': 0, 'not_found_404': 1058, 'http_429': 0, 'http_5xx_408_504': 0, 'max_retries_or_exception': 0, 'rescued_redirect': 0, 'rescued_fallback_html': 0, 'batches_written': 0, 'batch_size': 1000, 'concurrency': 60, 'retries': 5, 'timeout': 15.0, 'num_shards': 1, 'shard_index': 0, 'rescue_404': True, 'fallback_html': False, 'resume': True, 'pidfile': '/tmp/tiki_fetch.pid', 'started_at': '2025-10-19T14:37:24.936550+00:00', 'finished_at': '2025-10-19T14:56:56.697949+00:00', 'duration_seconds': 1171, 'duration_hms': '00:19:31'}
+[ERROR CSV] logs/fetch_errors_shard0.csv
+[RESUME] skipped 198941 IDs already present in data/out; remaining 1058
